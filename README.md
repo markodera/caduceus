@@ -1,6 +1,6 @@
-# Caduceus
+# Caduceus Workbench
 
-An interactive Billing & Webhooks API workbench powered by [AI Connect](https://github.com/tensorpass/aiconnect). Developers inspect realistic API endpoints, run guarded MCP tool calls on their own AI account (or TensorPass's free answers with a site key), and review HTTP traces and approval cards directly in the browser — with **no server-side model API key and no inference bill**.
+An interactive Billing & Webhooks API workbench powered by [AI Connect](https://github.com/tensorpass/aiconnect). Developers inspect realistic API endpoints, run guarded MCP tool calls on their own AI account (or TensorPass's free answers with a site key), and review HTTP traces and approval cards directly in the browser, with **no server-side model API key and no inference bill**.
 
 ## What it demonstrates
 

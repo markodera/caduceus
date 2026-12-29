@@ -18,7 +18,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Caduceus — Interactive API & Webhooks Workbench',
+  title: 'Caduceus Workbench: Interactive API & Webhooks',
   description: 'Inspect Acme Billing API docs, run guarded MCP tool calls on your own AI with AI Connect, '
     + 'and preview real approval boundaries with zero inference bill.',
 };

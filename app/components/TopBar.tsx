@@ -39,7 +39,7 @@ export function TopBar({
             <circle cx="12" cy="4" r="1.5" fill="currentColor" />
           </svg>
         </span>
-        <span className="brand-name">Caduceus</span>
+        <span className="brand-name">Caduceus Workbench</span>
       </div>
 
       <div className="topbar-search">

@@ -293,7 +293,7 @@ export function searchDocs(query: string): DocSearchResult[] {
     item: {
       kind: 'endpoint' as const,
       id: endpoint.id,
-      title: `${endpoint.method} ${endpoint.path} — ${endpoint.title}`,
+      title: `${endpoint.method} ${endpoint.path}: ${endpoint.title}`,
       summary: `${endpoint.summary} ${endpoint.policyNote}`,
       path: endpoint.path,
     },

@@ -1,53 +1,62 @@
-/* Caduceus design tokens and layout.
-   Precision laboratory-instrument aesthetic: cool slate canvas, crisp 1px hairlines,
-   IBM Plex Sans + IBM Plex Mono, and clinical teal (#0E7490) aligned with AI Connect's --aic-* tokens. */
+/* Caduceus Workbench design tokens and layout.
+   Precision dark laboratory-instrument aesthetic: deep slate canvas, crisp 1px hairlines,
+   IBM Plex Sans + IBM Plex Mono, and clinical teal aligned with AI Connect's --aic-* tokens. */
 
 :root {
-  --bg-canvas: #f6f8fa;
-  --bg-surface: #ffffff;
-  --bg-rail: #eef2f6;
-  --bg-code: #f0f4f8;
-  --ink-primary: #111827;
-  --ink-secondary: #4b5563;
-  --ink-muted: #64748b;
-  --border-hairline: #d8e0e8;
-  --border-strong: #b8c4d0;
-  --accent-teal: #0e7490;
-  --accent-teal-hover: #0a5f77;
-  --accent-teal-soft: #e0f2f7;
+  color-scheme: dark;
+  --bg-canvas: #0b1117;
+  --bg-surface: #111821;
+  --bg-rail: #0d141d;
+  --bg-code: #151f2b;
+  --ink-primary: #e6edf3;
+  --ink-secondary: #9fb0c2;
+  --ink-muted: #7c8fa3;
+  --border-hairline: #233040;
+  --border-strong: #33465a;
+  --accent-teal: #22b8cf;
+  --accent-teal-hover: #3bc9db;
+  --accent-teal-soft: rgba(34, 184, 207, 0.14);
 
-  --ok-ink: #0f766e;
-  --ok-bg: #ecfdf5;
-  --ok-border: #a7f3d0;
-  --warn-ink: #92400e;
-  --warn-bg: #fffbeb;
-  --warn-border: #fcd34d;
-  --err-ink: #991b1b;
-  --err-bg: #fef2f2;
-  --err-border: #fca5a5;
+  --ok-ink: #34d399;
+  --ok-bg: rgba(16, 185, 129, 0.14);
+  --ok-border: rgba(52, 211, 153, 0.32);
+  --warn-ink: #fbbf24;
+  --warn-bg: rgba(245, 158, 11, 0.14);
+  --warn-border: rgba(251, 191, 36, 0.32);
+  --err-ink: #f87171;
+  --err-bg: rgba(239, 68, 68, 0.14);
+  --err-border: rgba(248, 113, 113, 0.32);
 
   --radius-sm: 6px;
   --radius-md: 10px;
 }
 
-/* Scope --aic-* overrides to .app-shell and :root so Caduceus's palette always wins regardless of CSS import order. */
+/* Scope --aic-* overrides to .app-shell and :root so Caduceus Workbench's dark palette always wins regardless of CSS import order. */
 :root,
 .app-shell {
   --aic-font: var(--font-sans), system-ui, sans-serif;
   --aic-mono: var(--font-mono), ui-monospace, monospace;
-  --aic-ink: #111827;
-  --aic-muted: #4b5563;
-  --aic-surface: #ffffff;
-  --aic-ground: #f6f8fa;
-  --aic-border: #d8e0e8;
+  --aic-ink: #e6edf3;
+  --aic-ink-2: #c5d1de;
+  --aic-muted: #9fb0c2;
+  --aic-surface: #111821;
+  --aic-ground: #0b1117;
+  --aic-fill: #182330;
+  --aic-stripe: #141d28;
+  --aic-chip: #182330;
+  --aic-chip-ink: #d5e0eb;
+  --aic-border: #233040;
   --aic-accent: #0e7490;
   --aic-accent-ink: #ffffff;
-  --aic-cyan: #0e7490;
-  --aic-cyan-soft: #67b8cd;
-  --aic-cyan-faint: #e0f2f7;
-  --aic-halo: #e8f6fa;
-  --aic-focus: #0e7490;
-  --aic-field-edge: #94a3b8;
+  --aic-cyan: #22b8cf;
+  --aic-cyan-soft: rgba(34, 184, 207, 0.45);
+  --aic-cyan-faint: rgba(34, 184, 207, 0.14);
+  --aic-halo: rgba(34, 184, 207, 0.16);
+  --aic-focus: #22b8cf;
+  --aic-danger: #f87171;
+  --aic-field-edge: #3d5268;
+  --aic-backdrop: rgba(3, 7, 12, 0.68);
+  --aic-shadow: 0 20px 56px rgba(0, 0, 0, 0.55);
   --aic-panel-width: 440px;
   --aic-radius: 14px;
 }
@@ -123,7 +132,7 @@ a:focus-visible {
   width: 30px;
   height: 30px;
   border-radius: var(--radius-sm);
-  background: var(--accent-teal);
+  background: #0e7490;
   color: #ffffff;
 }
 
@@ -164,7 +173,7 @@ a:focus-visible {
   z-index: 40;
   max-height: 70vh;
   overflow-y: auto;
-  box-shadow: 0 18px 48px rgba(17, 24, 39, 0.14);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.52);
 }
 
 .topbar-actions {
@@ -187,7 +196,7 @@ a:focus-visible {
   padding: 0 14px;
   border: 1px solid var(--accent-teal);
   border-radius: var(--radius-sm);
-  background: var(--accent-teal);
+  background: #0e7490;
   color: #ffffff;
   font-family: inherit;
   font-size: 14px;
@@ -263,7 +272,7 @@ a:focus-visible {
 }
 
 .role-option[aria-pressed='true'] {
-  background: var(--accent-teal);
+  background: #0e7490;
   color: #ffffff;
 }
 
@@ -296,7 +305,7 @@ a:focus-visible {
 }
 
 .endpoint-item:hover {
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.05);
   border-color: var(--border-hairline);
 }
 
@@ -364,7 +373,7 @@ a:focus-visible {
 }
 
 .reset-btn:hover {
-  background: #f8fafc;
+  background: var(--bg-code);
 }
 
 /* Workbench content */
@@ -616,7 +625,7 @@ a:focus-visible {
 .method-tag[data-method='POST'] {
   color: var(--accent-teal);
   background: var(--accent-teal-soft);
-  border-color: #9dd4e3;
+  border-color: rgba(34, 184, 207, 0.36);
 }
 
 .method-tag[data-method='DELETE'] {
